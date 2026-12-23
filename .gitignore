@@ -1,0 +1,15 @@
+# Secretos y variables de entorno
+.env
+.env.*
+
+# Configuración local de Claude Code (permisos de esta máquina)
+.claude/settings.local.json
+
+# Sistema operativo y editores
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+
+# Dependencias (por si en el futuro se añaden herramientas con npm)
+node_modules/
